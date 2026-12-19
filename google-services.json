@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "463861693907",
+    "firebase_url": "https://moneybank-ff679-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "moneybank-ff679",
+    "storage_bucket": "moneybank-ff679.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463861693907:android:c48026d7a1277a76b50326",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBisCb6Noqf3Y7t_rxOsmec1n6j_Dpvx5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
